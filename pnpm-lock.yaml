@@ -304,11 +304,11 @@ importers:
         specifier: ^4.0.2
         version: 4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       appium-uiautomator2-driver:
-        specifier: ^10.4.2
-        version: 10.4.3(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))
+        specifier: ^10.7.0
+        version: 10.7.1(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))
       appium-xcuitest-driver:
-        specifier: ^13.8.5
-        version: 13.8.5(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))
+        specifier: ^13.8.6
+        version: 13.9.1(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
@@ -2407,8 +2407,8 @@ packages:
     resolution: {integrity: sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==}
     engines: {node: '>=12'}
 
-  appium-uiautomator2-driver@10.4.3:
-    resolution: {integrity: sha512-vtgxPwMuhbBfhXDALJhvq4/nAnTixBnLQbN6lzM/65d2wTtBuxahV37A1QE1YQN7gihtTDvvNXg8WkZyPjiZrQ==}
+  appium-uiautomator2-driver@10.7.1:
+    resolution: {integrity: sha512-N7sek5EZEmf+6KQ2eBj5tml03dnPplrOqQIKcoT/kWXfX59vwqsn1qwY74sGyY6P2MHepDSV0qB26IbLHNPFqQ==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0, npm: '>=10'}
     peerDependencies:
       appium: ^4.0.0-beta.8
@@ -2420,10 +2420,11 @@ packages:
       - asyncbox
       - axios
       - io.appium.settings
+      - picomatch
       - teen_process
 
-  appium-xcuitest-driver@13.8.5:
-    resolution: {integrity: sha512-ueBnArLIB1ESV//SHlsUprwAYMtpZXVimiYh4B0k1X995s9zXmrqEB58Na2RibDnDM2hrQriXZ4bnhqhUJEx1A==}
+  appium-xcuitest-driver@13.9.1:
+    resolution: {integrity: sha512-N5paZY4Pfn3saxQov2AK/xyxHR8oa0pvQmAr9c1ovZEUrDAkTRDYum8+k0WIMS+0ogvjOGvO7lx+UyidvVNS+A==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0, npm: '>=10'}
     peerDependencies:
       appium: ^4.0.0
@@ -2437,7 +2438,6 @@ packages:
       - appium-xcode
       - asyncbox
       - axios
-      - commander
       - dayjs
       - js2xmlparser2
       - lru-cache
@@ -6575,7 +6575,7 @@ snapshots:
 
   ansi-styles@6.2.3: {}
 
-  appium-uiautomator2-driver@10.4.3(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)):
+  appium-uiautomator2-driver@10.7.1(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)):
     dependencies:
       appium: 4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     optionalDependencies:
@@ -6583,7 +6583,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  appium-xcuitest-driver@13.8.5(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)):
+  appium-xcuitest-driver@13.9.1(@types/node@26.6.6)(appium@4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)):
     dependencies:
       appium: 4.0.2(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     optionalDependencies:
